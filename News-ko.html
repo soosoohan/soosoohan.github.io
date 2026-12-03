@@ -101,6 +101,13 @@ th:first-child,td:first-child{text-align:left}
   </section>
 
  <!-- 2026년 11월 -->
+  <section class="card" id="oct-2026">
+    <div class="section-title">2026년 11월 인기순위</div>
+    <table>
+      <thead><tr><th>Rank</th><th>Game</th><th>Change</th></tr></thead>
+      <tbody id="nov26Body"></tbody>
+    </table>
+  </section>
   
  <!-- 2026년 10월 -->
   <section class="card" id="oct-2026">
@@ -319,6 +326,7 @@ th:first-child,td:first-child{text-align:left}
 
 <script>
 const monthlyRanking = {
+ "2026-11": ["모음퀴즈","오목", "넘스톤", "야구게임", "트링클", "넘즐", "워퍼즈"],
  "2026-10": ["오목", "넘스톤", "야구게임", "트링클", "모음퀴즈", "워퍼즈","넘즐"],
  "2026-09": ["넘스톤", "오목", "트링클", "워퍼즈", "야구게임", "넘즐","모음퀴즈"],
  "2026-08": ["오목", "넘스톤", "야구게임","워퍼즈", "트링클", "모음퀴즈", "넘즐"],
@@ -557,6 +565,7 @@ function drawAllTimeline(selectedYear) {
 }
 
 function initializePage() {
+ drawRankingTable("2026-11", "nov26Body", "2026-10");
  drawRankingTable("2026-10", "oct26Body", "2026-09");
  drawRankingTable("2026-09", "sep26Body", "2026-08");
  drawRankingTable("2026-08", "aug26Body", "2026-07");
