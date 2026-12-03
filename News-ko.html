@@ -93,7 +93,14 @@ th:first-child,td:first-child{text-align:left}
  <nav class="topnav">
    <a href="#timeline">전체 연표</a>
  </nav>
-<!-- 2026년 11월 -->
+
+ <!-- 2026년 12월 -->
+  <section class="card">
+    <div class="section-title">📅 2026년 12월 타임라인</div>
+    <div class="timeline" id="dec26Timeline"></div>
+  </section>
+
+ <!-- 2026년 11월 -->
   <section class="card">
     <div class="section-title">📅 2026년 11월 타임라인</div>
     <div class="timeline" id="nov26Timeline"></div>
@@ -335,9 +342,10 @@ const monthlyRanking = {
 };
 
 const monthlyNews = {
-"2026-11": [
-  "2026-11-13: 수수랜드 사용자 7,000명 달성"
+"2026-12": [
+  "2026-12-02: 수수랜드 사용자 7,000명 달성"
 ],
+"2026-11": [],
 "2026-10": [
   "2026-10-04: 수수랜드 사용자 6,000명 달성"
 ],
@@ -570,6 +578,7 @@ function initializePage() {
  drawRankingTable("2025-08", "aug25Body", "2025-07");
  drawRankingTable("2025-07", "jul25Body", null);
 
+ drawTimeline("2026-12", "dec26Timeline");
  drawTimeline("2026-11", "nov26Timeline");
  drawTimeline("2026-10", "oct26Timeline");
  drawTimeline("2026-09", "sep26Timeline");
