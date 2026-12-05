@@ -47,23 +47,26 @@
 body{margin:0;background:#faf7f3;color:var(--ink);font-family:system-ui,apple-system,Segoe UI,Roboto,sans-serif;font-size:20px;}
 
 .toolbar {
-  padding: 6px 0;    
-  background: #e9dccb;
+  position: relative;
+  background: #fff;
   border: none;
   width: 800px;
   max-width: 100%;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   box-sizing: border-box;
-  background:#fff;
- 
-  border-radius:12px;
-  padding:12px;
-  margin:10px 0
-  font-size: 44px;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 10px 0;
 }
 
+.toolbar h1 {
+  margin: 0;
+  font-size: 44px;
+  text-align: center;
+}
+ 
 .back-button {
   margin-left: 44px;
   flex-shrink: 0;
