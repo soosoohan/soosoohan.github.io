@@ -207,10 +207,10 @@ The goal is to connect dots and create as many non-overlapping triangles as poss
 Worpuzz는 격자를 탐험하여 숨겨진 단어를 찾는 게임입니다!  
 Worpuzz is a game where you explore a grid to find hidden words!   
 
-(“Worpuzz”라는 이름은 “Word”와 “Puzzle”의 조합입니다.)  
-(The name “Worpuzz” is a combination of “Word” and “Puzzle.”)   
+(“Worpuzz”라는 이름은 “word”와 “puzzle”의 조합입니다.)  
+(The name “Worpuzz” is a combination of “word” and “puzzle.”)   
 
-(“Worpuzzmate”라는 이름은 “Word”와 “Puzzle“과 “mate“의 조합입니다.)   
+(“Worpuzzmate”라는 이름은 “word”와 “puzzle“과 “mate“의 조합입니다.)   
 (The name “Worpuzzmate” is a combination of “Word”, “Puzzle” and “mate“.)   
 
 
@@ -366,7 +366,7 @@ Results must be natural numbers only.
 |-----------|---------|----------|-------|
 |`+`, `-`   |Numzzle Cho, Numzzle Cho Max, Numzzle Cho Mini|Numpple Cho, Numpple Cho Max, Numpple Cho Mini     |Numtle hard|
 |`+`, `-`, `×`    |Numzzle Jam, Numzzle Jam Max, Numzzle Jam Mini|Numpple Jam, Numpple Jam Max, Numpple Jam Mini   ||
-|`+`, `-`, `×`, `÷`   |Numzzle, Numzzle Max, Numzzle Mini  |Numpple, Numpple Max, Numple Mini     |Numtle easy|
+|`+`, `-`, `×`, `÷`   |Numzzle, Numzzle Max, Numzzle Mini  |Numpple, Numpple Max, Numple Mini  |Numtle easy|
 |`+`, `-`, `×`, `÷`, `√`, `π`|Numzzle Up (Very Difficult)  |—      ||
 |`+`, `-`, `×`, `÷`, `(`, `)`       |||Numtter |
 
@@ -378,18 +378,18 @@ Results must be natural numbers only.
 
 | 카드 사용 방식                 | 포함된 게임 종류                  |
 |----------------------------|------------------------------|
-| 모든 카드 사용                 | 넘즐 X, 넘플 X                |
+| 모든 카드 사용                 | 넘즐X, 넘플X                |
 | 카드 일부만 사용하는 것 허용       | 넘즐, 넘플, 넘털, 넘틀      |
-| 여러 장으로 여러자리 숫자만들기 금지 | 넘즐초, 넘플초, 넘즐 X, 넘플 X           |
+| 여러 장으로 여러자리 숫자만들기 금지 | 넘즐초, 넘플초, 넘즐X, 넘X           |
 | 여러 장으로 여러자리 숫자만들기 허용 | 넘즐잼, 넘즐, 넘즐업, 넘플잼, 넘플, 넘털, 넘틀    |
 
 ### 🃏 Classification by Card Usage Rules
 
 |Card Usage Method             |Included Game Types             |
 |-----------|---------|
-|Must use all cards            |Numzzle X, Numpple X    |
+|Must use all cards            |NumzzleX, NumppleX    |
 |Allowed to use only some cards|Numzzle, Numpple, Numtter, Numtle      |
-|Multi-digit numbers prohibited|Numzzle Cho, Numpple Cho, Numzzle X, Numpple X  |
+|Multi-digit numbers prohibited|Numzzle Cho, Numpple Cho, NumzzleX, NumppleX  |
 |Multi-digit numbers allowed   |Numzzle Jam, Numzzle, Numzzle Up, Numpple Jam, Numpple, Numtter, Numtle|
 
 ---
