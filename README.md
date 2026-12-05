@@ -330,14 +330,13 @@ Pass = lose 1 life. You have 5 lives.
 수식 결과는 자연수만 인정됩니다.  
 Results must be natural numbers only.  
 
-
 ### 📌 게임 종류 비교
 
 | 수식 결과 방식       | 👤🆚🤖컴퓨터와 대결   | 👤🆚👤사용자 2인 대결 |👤사용자 혼자하기|
 |------------------|--------------|----------------|----|
 | 🎯 목표값 맞추기     | 넘즐         | 넘플           |넘털, 넘틀|
-| 🧮 최대값 만들기    | 넘즐X 맥스    | 넘플X 맥스  | |
-| 🧮 최소값 만들기    | 넘즐X 미니    | 넘플X 미니    |  |
+| 🧮 최댓값 만들기    | 넘즐X 맥스    | 넘플X 맥스  | |
+| 🧮 최솟값 만들기    | 넘즐X 미니    | 넘플X 미니    |  |
 
 ### 📌 Game Types Comparison
 
@@ -364,10 +363,10 @@ Results must be natural numbers only.
 
 |Operations Used  |Numzzle   👤🆚🤖 |Numpple   👤🆚👤   |👤Numtter,Numtle|
 |-----------|---------|----------|-------|
-|`+`, `-`   |Numzzle Cho, Numzzle Cho Max, Numzzle Cho Mini|Numpple Cho, Numpple Cho Max, Numpple Cho Mini     |Numtle hard|
-|`+`, `-`, `×`    |Numzzle Jam, Numzzle Jam Max, Numzzle Jam Mini|Numpple Jam, Numpple Jam Max, Numpple Jam Mini   ||
-|`+`, `-`, `×`, `÷`   |Numzzle, Numzzle Max, Numzzle Mini  |Numpple, Numpple Max, Numple Mini  |Numtle easy|
-|`+`, `-`, `×`, `÷`, `√`, `π`|Numzzle Up (Very Difficult)  |—      ||
+|`+`, `-`   |Numzzle Cho, NumzzleX Cho |Numpple Cho, NumppleX Cho   |Numtle hard|
+|`+`, `-`, `×`    |Numzzle Jam, NumzzleX Jam|Numpple Jam, NumppleX Jam ||
+|`+`, `-`, `×`, `÷`   |Numzzle, NumzzleX  |Numpple, NumppleX      |Numtle easy|
+|`+`, `-`, `×`, `÷`, `√`, `π`|**Numzzle Up** (Very Difficult)  |—      ||
 |`+`, `-`, `×`, `÷`, `(`, `)`       |||Numtter |
 
 ※ “Jam” indicates intermediate difficulty, “Up” indicates advanced/expert expansion.
@@ -380,8 +379,7 @@ Results must be natural numbers only.
 |----------------------------|------------------------------|
 | 모든 카드 사용                 | 넘즐X, 넘플X                |
 | 카드 일부만 사용하는 것 허용       | 넘즐, 넘플, 넘털, 넘틀      |
-| 여러 장으로 여러자리 숫자만들기 금지 | 넘즐초, 넘플초, 넘즐X, 넘X           |
-| 여러 장으로 여러자리 숫자만들기 허용 | 넘즐잼, 넘즐, 넘즐업, 넘플잼, 넘플, 넘털, 넘틀    |
+| 여러 장으로 여러자리 숫자만들기 금지 | 넘즐초, 넘플초, 넘즐X 초, 넘플X 초           |
 
 ### 🃏 Classification by Card Usage Rules
 
@@ -389,8 +387,7 @@ Results must be natural numbers only.
 |-----------|---------|
 |Must use all cards            |NumzzleX, NumppleX    |
 |Allowed to use only some cards|Numzzle, Numpple, Numtter, Numtle      |
-|Multi-digit numbers prohibited|Numzzle Cho, Numpple Cho, NumzzleX, NumppleX  |
-|Multi-digit numbers allowed   |Numzzle Jam, Numzzle, Numzzle Up, Numpple Jam, Numpple, Numtter, Numtle|
+|Multi-digit numbers prohibited|Numzzle Cho, Numpple Cho, NumzzleX Cho, NumppleX Cho  |
 
 ---
  
