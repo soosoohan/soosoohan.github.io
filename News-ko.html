@@ -45,12 +45,39 @@
 :root{--paper:#fff8ef;--frame:#e9dccb;--ink:#222;--muted:#7a6c5b;--dot:#c9b79e}
 
 body{margin:0;background:#faf7f3;color:var(--ink);font-family:system-ui,apple-system,Segoe UI,Roboto,sans-serif;font-size:20px;}
-.back-button { position: fixed;  top: max(48px, env(safe-area-inset-top) + 20px);  left: 22px;  width: 44px; height: 44px; padding: 0; background: transparent; order: none; border-radius: 22%; cursor: pointer; z-index: 100; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.25); }
 
-.back-button img {width: 100%;height: 100%;object-fit: cover;display: block;}
+.toolbar {
+  padding: 6px 0;    
+  background: #e9dccb;
+  border: none;
+  width: 800px;
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  background:#fff;
+ 
+  border-radius:12px;
+  padding:12px;
+  margin:10px 0
+  font-size: 44px;
+}
 
-.back-button:active {transform: scale(0.92);transition: transform 0.1s;}
-  
+.back-button {
+  margin-left: 44px;
+  flex-shrink: 0;
+  width: 44px; height: 44px; padding: 0;
+  background: transparent; border: none;
+  border-radius: 22%; cursor: pointer; overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+ .back-button img {width: 100%;height: 100%;object-fit: cover;display: block;}
+
+  .back-button:active {transform: scale(0.92);transition: transform 0.1s;}
+
+    
  .wrap{max-width:600px;margin:auto;padding:18px}
 h1{font-size:26px;margin:0 0 10px}
 .topnav{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
@@ -79,7 +106,7 @@ th:first-child,td:first-child{text-align:left}
 .desc{color:#4f4a43;font-size:20px;margin:0}
 
 @media (max-width: 480px) {
- .back-button { top: max(30px, env(safe-area-inset-top) + 10px); left: 10px;  width: 40px; height: 40px; }
+ .back-button { width: 40px;height: 40px;}
  .desc{font-size:15px;}
  table{font-size:15px;}
  .timeline{font-size:15px; 
@@ -87,10 +114,16 @@ th:first-child,td:first-child{text-align:left}
 </style>
 </head>
 <body>
-<button class="back-button" onclick="location.href='https://soosooland.com/'" aria-label="수수랜드 홈으로">
-   <img src="https://soosooland.com/images/home.png" alt="수수랜드 홈"></button>
+<link rel="stylesheet" href="toolbar.css">
+
+
 <div class="wrap">
- <h1>📰 수수랜드 소식</h1>
+<div class="toolbar">
+  <button class="back-button" onclick="location.href='https://soosooland.com/'" aria-label="수수랜드 홈으로">
+  <img src="https://soosooland.com/images/home.png" alt="수수랜드 홈">
+</button> 📰 수수랜드 소식
+  </div> <!-- .toolbar -->
+ 
  <nav class="topnav">
    <a href="#timeline">전체 연표</a>
  </nav>
