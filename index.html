@@ -237,19 +237,21 @@ body {
     gap: 20px;
 }
 
+
 .game-card {
-        background: rgba(255,255,255,0.95);
-        border-radius: 15px;
-    max-width: 210px; 
+    background: rgba(255,255,255,0.95);
+    border-radius: 15px;
+    max-width: 210px;
     width: 100%;
-    padding: 15px; 
-        box-shadow: 0 8px 25px rgba(0,0,0,0.3);
-        transition: all 0.3s ease;
-        cursor: pointer;
-        position: relative;
+    padding: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
     display: flex;
     flex-direction: column;
 }
+
 
 .game-card:hover {
         transform: translateY(-5px);
@@ -285,16 +287,17 @@ body {
 }
 
 .game-description-text {
-        color: #333;
-        line-height: 1.2;
-        margin-bottom: 15px;
-        font-size: 1rem;
-        word-wrap: break-word;
-        text-align: center;  
+    color: #333;
+    line-height: 1.2;
+    margin-bottom: 5px;
+    font-size: 1rem;
+    word-wrap: break-word;
+    text-align: center;
     flex: 1;
     display: flex;
     flex-direction: column;
-    }
+}
+
 .game-difficulty {
     background: #fcd2e1;
     color: #6486a1;
@@ -319,10 +322,20 @@ body {
 
 .card-img {
     margin-top: auto;
+    padding-top: 10px;
     text-align: center;
 }
 
-
+.card-img img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    border-radius: 8px;
+}
 .github-link {
         color: #2e8b8b;
         text-decoration: none;
@@ -475,6 +488,9 @@ body {
 .game-title {
         font-size: clamp(0.9rem, 3vw, 1.1rem);
 }
+    .card-img img {
+        max-width: 150px;
+    }
 #installButtonKo {
      padding: 15px;
         }
@@ -483,6 +499,8 @@ body {
         }
  
 }
+
+
 
 @media (max-width: 480px) {
 .hub-title {
@@ -496,6 +514,9 @@ body {
 }
 .header-buttons {
       gap: 10px;
+    }
+    .card-img img {
+        max-width: 130px;
     }
 }
 
@@ -523,7 +544,7 @@ body {
       padding: 15px;
         }
 
-    }
+}
 
 </style>
 
@@ -676,7 +697,7 @@ setTimeout(() => {
  <div class="games-hub">
 <div class="games-hub-header">
   <a href="/" class="hub-logo">
-    <img src="banner/banner2.png" alt="Soosooland 수수랜드">
+    <img src="https://soosooland.com/banner/banner2.png" alt="Soosooland 수수랜드">
   </a>
   <div class="header-buttons">
     <div class="language-toggle">
@@ -725,9 +746,6 @@ setTimeout(() => {
         </a>
         </div>
       </div>
-
-
-
 <div class="game-description-text">
     <div class="ko-text lang-block">
         <strong>숫자 카드와 연산카드로 수식을 만들기</strong>
@@ -743,8 +761,7 @@ setTimeout(() => {
     </div>
 </div>
         </div>
-          </div>
-    </div>
+          
 <!-- 넘즐X -->
 <div class="game-card" data-category="math" data-rank="31" data-mobile="true"
      onclick="location.href='https://soosooland.com/numzzlex/'">
@@ -762,22 +779,21 @@ setTimeout(() => {
     </div>
   </div>
 
-  <div class="game-description-text">
-    <div class="ko-text">
-      <strong>숫자 카드와 연산카드로 수식을 만들기</strong><br>
-      <div align="center">
-        <img src="https://soosooland.com/images/numzzlex.png" width="150" alt="Numzzle X - Number Game">
-      </div>
+<div class="game-description-text">
+    <div class="ko-text lang-block">
+              <strong>숫자 카드와 연산카드로 수식을 만들기</strong> 
+<div class="card-img">
+ <img src="https://soosooland.com/images/numzzlex.png" width="150" alt="Numzzle X - Number Game">
+        </div>
     </div>
-    <div class="en-text hidden">
-      <strong>Create equations using number and operation cards</strong><br>
-      <div align="center">
+    <div class="en-text lang-block hidden">
+      <strong>Create equations using number and operation cards</strong>
+        <div class="card-img">
         <img src="https://soosooland.com/images/numzzlex.png" width="150" alt="Numzzle X - Number Game">
+       </div> 
       </div>
     </div>
   </div>
-</div>
-
 
  <!-- 넘플 -->
 <div class="game-card" data-category="math" data-rank="32" data-mobile="true" onclick="location.href='https://soosooland.com/numpple/'">
@@ -793,21 +809,24 @@ setTimeout(() => {
       </a>
       </div>
     </div>
+
     <div class="game-description-text">
-      <div class="ko-text">
-      <strong>숫자 카드와 연산카드로 수식을 만들기</strong><br>
-        <div align="center">
+    <div class="ko-text lang-block">
+      <strong>숫자 카드와 연산카드로 수식을 만들기</strong>
+        <div class="card-img">
+        
   <img src="https://soosooland.com/images/numpple.png" width="150" alt="Numzzle - Number Game">
         </div>
       </div>
-      <div class="en-text hidden">
-      <strong>Create equations using number and operation cards</strong><br>
-        <div align="center">
+    <div class="en-text lang-block hidden">
+      <strong>Create equations using number and operation cards</strong>
+        <div class="card-img">
+        
   <img src="https://soosooland.com/images/numpple.png" width="150" alt="Numzzle - Number Game">
         </div>
+      </div>
       </div>
   </div>
-</div>
 
  <!-- 넘플X-->
 <div class="game-card" data-category="math" data-rank="19" data-mobile="true" onclick="location.href='https://soosooland.com/numpplex/'">
@@ -823,21 +842,24 @@ setTimeout(() => {
       </a>
       </div>
     </div>
+
     <div class="game-description-text">
-      <div class="ko-text">
-      <strong>숫자 카드와 연산카드로 수식을 만들기</strong><br>
-        <div align="center">
+    <div class="ko-text lang-block">
+      <strong>숫자 카드와 연산카드로 수식을 만들기</strong>
+        <div class="card-img">
+        
   <img src="https://soosooland.com/images/numpplex.png" width="150" alt="Numzzle - Number Game">
         </div>
       </div>
-      <div class="en-text hidden">
-      <strong>Create equations using number and operation cards</strong><br>
-        <div align="center">
+    <div class="en-text lang-block hidden">
+      <strong>Create equations using number and operation cards</strong>
+        <div class="card-img">
+        
   <img src="https://soosooland.com/images/numpplex.png" width="150" alt="Numzzle - Number Game">
+</div>
         </div>
       </div>
   </div>
-</div>
 
  <!-- 넘털 게임 -->
 <div class="game-card" data-category="math" data-rank="9" data-mobile="true" onclick="location.href='https://soosooland.com/numtter/'">
@@ -853,22 +875,23 @@ setTimeout(() => {
             </a>
             </div>
          </div>
+
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>숫자카드를 다 털면 성공</strong><br>
-                 <div align="center">
+    <div class="ko-text lang-block">
+                   <strong>숫자카드를 다 털면 성공</strong>
+        <div class="card-img">
   <img src="https://soosooland.com/images/numtter.png" width="140" alt="Numzzle - Number Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>Create equations using number and operation cards</strong><br>
-                 <div align="center">
+                 <div class="en-text lang-block hidden">
+                   <strong>Create equations using number and operation cards</strong>
+        <div class="card-img">
   <img src="https://soosooland.com/images/numtter.png" width="140" alt="Numzzle - Number Game">
+                 </div>
                  </div>
              </div>             
         </div>
-    </div>
-
+    
  <!-- 넘틀 -->
 <div class="game-card" data-category="math" data-rank="13" data-mobile="true" onclick="location.href='https://soosooland.com/numtle/'">
 <div class="game-card-header">
@@ -883,20 +906,21 @@ setTimeout(() => {
             </a>
             </div>
          </div>
+
+
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>숫자카드와 연산기호로 수식 만들기</strong><br>
-                 <div align="center">
+    <div class="ko-text lang-block">
+                   <strong>숫자카드와 연산기호로 수식 만들기</strong>
+        <div class="card-img">
+        <img src="https://soosooland.com/images/numtle.png" width="140" alt="Numzzle - Number Game">
+                 </div>
+             </div>
+    <div class="en-text lang-block hidden">
+                   <strong>Create equations using number and operation cards</strong>
+        <div class="card-img">
   <img src="https://soosooland.com/images/numtle.png" width="140" alt="Numzzle - Number Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>Create equations using number and operation cards</strong><br>
-                 <div align="center">
-  <img src="https://soosooland.com/images/numtle.png" width="140" alt="Numzzle - Number Game">
-                 </div>
-             </div>
-             
         </div>
     </div>
 
@@ -918,19 +942,20 @@ setTimeout(() => {
             </a>
             </div>
          </div>
+
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>🪨 드롭 & 머지 퍼즐</strong><br>
-                 <div align="center">
+    <div class="ko-text lang-block">
+                   <strong>🪨 드롭 & 머지 퍼즐</strong>
+        <div class="card-img">
   <img src="https://soosooland.com/images/numstone.png" width="150" alt="stone - Merge Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>🪨 drop & merge puzzle</strong><br>
-                 <div align="center">
+    <div class="en-text lang-block hidden">
+                   <strong>🪨 drop & merge puzzle</strong>
+        <div class="card-img">
   <img src="https://soosooland.com/images/numstone.png" width="150" alt="Stone - Merge Game">
                  </div>
-             </div>             
+                 </div>
         </div>
     </div>
 
@@ -947,21 +972,22 @@ setTimeout(() => {
                     <span class="en-text hidden">NumDrops</span>
             </a></div>
          </div>
+
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>💧 드롭 & 머지 퍼즐</strong><br>
-                 <div align="center">
-  <img src="https://soosooland.com/images/numdrops.png" width="150" alt="stone - Merge Game">
+    <div class="ko-text lang-block">
+                   <strong>💧 드롭 & 머지 퍼즐</strong>
+  <div class="card-img">
+       <img src="https://soosooland.com/images/numdrops.png" width="150" alt="stone - Merge Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>💧 drop & merge puzzle</strong><br>
-                 <div align="center">
-  <img src="https://soosooland.com/images/numdrops.png" width="150" alt="Stone - Merge Game">
+             <div class="en-text lang-block hidden">
+                   <strong>💧 drop & merge puzzle</strong>
+                  <div class="card-img">
+        <img src="https://soosooland.com/images/numdrops.png" width="150" alt="Stone - Merge Game">
+                 </div>
                  </div>
              </div>             
         </div>
-    </div>
   <!-- 넘넘 -->
 <div class="game-card" data-category="strategy" data-rank="17" data-mobile="true" onclick="location.href='https://soosooland.com/numnum/'">
  <div class="game-card-header">
@@ -975,22 +1001,23 @@ setTimeout(() => {
                     <span class="en-text hidden">NumNum</span>
             </a></div>
          </div>
+
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>🍎 드롭 & 머지 퍼즐</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+  
+                   <strong>🍎 드롭 & 머지 퍼즐</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/numnum/numnum1.png" width="150" alt="Numnum - Merge Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>🍎 drop & merge puzzle</strong><br>
-                 <div align="center">
+             <div class="en-text lang-block hidden">
+                   <strong>🍎 drop & merge puzzle</strong>
+<div class="card-img">
   <img src="https://soosooland.com/numnum/numnum1.png" width="150" alt="Numnum - Merge Game">
                  </div>
              </div>             
         </div>
     </div>
-
   <!-- 넘카오스 -->
 <div class="game-card" data-category="strategy" data-rank="36" data-mobile="true" onclick="location.href='https://soosooland.com/numchaos/'">
 <div class="game-card-header">
@@ -1004,22 +1031,23 @@ setTimeout(() => {
                     <span class="en-text hidden">NumChaos</span>
             </a></div>
          </div>
+
+
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>🌀 드롭 & 머지 퍼즐</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                   <strong>🌀 드롭 & 머지 퍼즐</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/numchaos/numchaos1.png" width="150" alt="stone - Merge Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>🌀 drop & merge puzzle</strong><br>
-                 <div align="center">
+             <div class="en-text lang-block hidden">
+                   <strong>🌀 drop & merge puzzle</strong>
+<div class="card-img">
   <img src="https://soosooland.com/numchaos/numchaos1.png" width="150" alt="Stone - Merge Game">
                  </div>
              </div>             
         </div>
     </div>
-
   <!-- 넘붐 -->
 <div class="game-card" data-category="strategy" data-rank="30" data-mobile="true" onclick="location.href='https://soosooland.com/numboom/'">
 <div class="game-card-header">
@@ -1034,15 +1062,15 @@ setTimeout(() => {
             </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>🔥 드롭 & 머지 퍼즐</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                   <strong>🔥 드롭 & 머지 퍼즐</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/numboom/numboomcard.jpeg" width="150" alt="stone - Merge Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>🔥 drop & merge puzzle</strong><br>
-                 <div align="center">
+             <div class="en-text lang-block hidden">
+                   <strong>🔥 drop & merge puzzle</strong>
+<div class="card-img">
   <img src="https://soosooland.com/numboom/numboomcard.jpeg" width="150" alt="Stone - Merge Game">
                  </div>
              </div>             
@@ -1062,21 +1090,20 @@ setTimeout(() => {
             </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                   <strong>드롭 & 머지 퍼즐</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                   <strong>드롭 & 머지 퍼즐</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/images/numstamp6.png" width="150" alt="stone - Merge Game">
                  </div>
              </div>
-             <div class="en-text hidden">
-                   <strong>drop & merge puzzle</strong><br>
-                 <div align="center">
+             <div class="en-text lang-block hidden">
+                   <strong>drop & merge puzzle</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/numstamp6.png" width="150" alt="Stone - Merge Game">
                  </div>
              </div>             
         </div>
     </div>
-    
  <!-- 모음스쿨 -->
 <div class="game-card" data-category="quiz" data-rank="1" data-mobile="true" onclick="location.href='https://soosooland.com/school/'">
       <div class="rank-badge rank-1">
@@ -1095,21 +1122,20 @@ setTimeout(() => {
        </a></div>
            </div>
            <div class="game-description-text">
-               <div class="ko-text">
-                    <strong>초등학생 학습 퀴즈</strong><br>
-                   <div align="center">
+               <div class="ko-text lang-block">
+                    <strong>초등학생 학습 퀴즈</strong>
+                   <div class="card-img">
   <img src="https://soosooland.com/images/school5.png" width="150" alt="Moeum School">
                    </div>
               </div>
-              <div class="en-text hidden">
-                    <strong>Learning Quiz</strong><br>
-                  <div align="center">
+              <div class="en-text lang-block hidden">
+                    <strong>Learning Quiz</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/school5.png" width="150" alt="Moeum School">
                   </div>
               </div>
-              
+           </div>   
          </div>
-    </div>
    <!-- 모음사전 -->
 <div class="game-card" data-category="quiz" data-rank="5" data-mobile="true" onclick="location.href='https://soosooland.com/dict/'">
   <div class="game-card-header">
@@ -1124,21 +1150,20 @@ setTimeout(() => {
        </a></div>
            </div>
            <div class="game-description-text">
-               <div class="ko-text">
-                    <strong>초등학생 학습 퀴즈</strong><br>
-                   <div align="center">
+               <div class="ko-text lang-block">
+                    <strong>초등학생 학습 퀴즈</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/dict3.png" width="150" alt="Moeum Dict">
                    </div>
               </div>
-              <div class="en-text hidden">
-                    <strong>Learning Quiz</strong><br>
-                  <div align="center">
+              <div class="en-text lang-block hidden">
+                    <strong>Learning Quiz</strong>
+                  <div class="card-img">
   <img src="https://soosooland.com/images/dict3.png" width="150" alt="Moeum Dict">
                   </div>
               </div>
-              
+           </div>   
          </div>
-    </div>
 <!-- 하루 모음 -->
 <div class="game-card" data-category="quiz" data-rank="8" data-mobile="true" onclick="location.href='https://soosooland.com/haroo/'">
 <div class="game-card-header">
@@ -1153,21 +1178,20 @@ setTimeout(() => {
               </a> </div>
            </div>
            <div class="game-description-text">
-               <div class="ko-text">
-                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong><br>
-                   <div align="center">
+               <div class="ko-text lang-block">
+                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/haroomoeum.png" width="150" alt="Haroo Moeum">
                    </div>
               </div>
-              <div class="en-text hidden">
-                    <strong>Korean Hangman</strong><br>
-                  <div align="center">
+              <div class="en-text lang-block hidden">
+                    <strong>Korean Hangman</strong>
+                  <div class="card-img">
   <img src="https://soosooland.com/images/haroomoeum.png" width="150" alt="Haroo Moeum">
                   </div>
               </div>
          </div>
     </div>
-
 <!-- 모음퀴즈 -->
 <div class="game-card" data-category="quiz" data-rank="15" data-mobile="true" onclick="location.href='https://soosooland.com/moeum-quiz/'">
 <div class="game-card-header">
@@ -1182,21 +1206,20 @@ setTimeout(() => {
               </a> </div>
            </div>
            <div class="game-description-text">
-               <div class="ko-text">
-                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong><br>
-                   <div align="center">
+               <div class="ko-text lang-block">
+                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong>
+                   <div class="card-img">
   <img src="https://soosooland.com/images/moeumquiz3.png" width="150" alt="Moeum Quiz - Korean vowel puzzle">
                    </div>
               </div>
-              <div class="en-text hidden">
-                    <strong>Korean Hangman</strong><br>
-                  <div align="center">
+              <div class="en-text lang-block hidden">
+                    <strong>Korean Hangman</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/moeumquiz3.png" width="150" alt="Moeum Quiz - Korean vowel puzzle">
                   </div>
               </div>
          </div>
     </div>
-
 <!-- 둘이모음 -->
 <div class="game-card" data-category="quiz" data-rank="14" data-mobile="true" onclick="location.href='https://soosooland.com/doori/'">
 <div class="game-card-header">
@@ -1211,15 +1234,15 @@ setTimeout(() => {
               </a> </div>
            </div>
            <div class="game-description-text">
-               <div class="ko-text">
-                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong><br>
-                   <div align="center">
+               <div class="ko-text lang-block">
+                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong>
+                   <div class="card-img">
   <img src="https://soosooland.com/images/doorimoeum.png" width="150" alt="Doori Moeum - Korean vowel puzzle">
                    </div>
               </div>
-              <div class="en-text hidden">
-                    <strong>Korean Hangman</strong><br>
-                  <div align="center">
+              <div class="en-text lang-block hidden">
+                    <strong>Korean Hangman</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/doorimoeum.png" width="150" alt="Doori Moeum - Korean vowel puzzle">
                   </div>
               </div>
@@ -1239,21 +1262,20 @@ setTimeout(() => {
                </a></div>
            </div>
            <div class="game-description-text">
-               <div class="ko-text">
-                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong><br>
-                   <div align="center">
+               <div class="ko-text lang-block">
+                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/moeumbattle4.png" width="150" alt="Moeum Battle - Korean vowel puzzle">
                    </div>
               </div>
-              <div class="en-text hidden">
-                    <strong>Korean Hangman</strong><br>
-                  <div align="center">
+              <div class="en-text lang-block hidden">
+                    <strong>Korean Hangman</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/moeumbattle4.png" width="150" alt="Moeum Battle - Korean vowel puzzle">
                   </div>
               </div>
          </div>
     </div>
-
      <!-- 모음 라운드 -->
 <div class="game-card" data-category="quiz" data-rank="7" data-mobile="true" onclick="location.href='https://soosooland.com/round/'">
      <div class="game-card-header">
@@ -1268,19 +1290,18 @@ setTimeout(() => {
            </a> </div>
            </div>
            <div class="game-description-text">
-               <div class="ko-text">
-                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong><br>
-                   <div align="center">
+               <div class="ko-text lang-block">
+                    <strong>빈 자리에 자음을 넣어 완성하세요.</strong>
+                   <div class="card-img">
   <img src="https://soosooland.com/images/moeumround.png" width="150" alt="Moeum Round - Korean vowel puzzle">
                    </div>
               </div>
-              <div class="en-text hidden">
-                    <strong>Korean Hangman</strong><br>
-                  <div align="center">
+              <div class="en-text lang-block hidden">
+                    <strong>Korean Hangman</strong>
+<div class="card-img">
   <img src="https://soosooland.com/images/moeumround.png" width="150" alt="Moeum Round - Korean vowel puzzle">
                   </div>
               </div>
-              
          </div>
     </div>
 
@@ -1298,15 +1319,15 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>숫자 힌트를 보고 큰 격자 속에 숨은 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>숫자 힌트를 보고 큰 격자 속에 숨은 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/wordminelarge.png" width="150" alt="Wordmine Large">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find the hidden word within large grid using the number hints.</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find the hidden word within large grid using the number hints.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/wordminelarge.png" width="150" alt="Wordmine Large">
                  </div>
             </div>
@@ -1326,15 +1347,15 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>숫자 힌트를 보고 작은 격자 속에 숨은 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>숫자 힌트를 보고 작은 격자 속에 숨은 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/minewordermini.jpeg" width="150" alt="minewordermini">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find the hidden word within the small grid using the number hints.</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find the hidden word within the small grid using the number hints.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/minewordermini.jpeg" width="150" alt="minewordermini">
                  </div>
             </div>
@@ -1354,15 +1375,15 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>숫자 힌트를 보고 중간 격자 속에 숨은 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>숫자 힌트를 보고 중간 격자 속에 숨은 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/mineworder3.png" width="150" alt="mineworder">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find the hidden word within the medium grid using the number hints.</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find the hidden word within the medium grid using the number hints.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/mineworder3.png" width="150" alt="mineworder">
                  </div>
             </div>
@@ -1382,15 +1403,15 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>숫자 힌트를 보고 큰 격자 속에 숨은 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>숫자 힌트를 보고 큰 격자 속에 숨은 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/mineworderlarge.png" width="150" alt="Mineworder Large">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find the hidden word within the large grid using the number hints.</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find the hidden word within the large grid using the number hints.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/mineworderlarge.png" width="150" alt="Mineworder Large">
                  </div>
             </div>
@@ -1410,15 +1431,15 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>숫자 힌트를 보고 중간 격자 속에 숨은 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>숫자 힌트를 보고 중간 격자 속에 숨은 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/wordmine2.png" width="150" alt="Wordmine">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find the hidden word within the medium grid using the number hints.</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find the hidden word within the medium grid using the number hints.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/wordmine2.png" width="150" alt="Wordmine">
                  </div>
             </div>
@@ -1438,21 +1459,20 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>숫자 힌트를 보고 작은 격자 속에 숨은 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>숫자 힌트를 보고 작은 격자 속에 숨은 단어를 찾으세요.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/wordminemini.png" width="150" alt="Wordminemini">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find the hidden word within the small grid using the number hints.</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find the hidden word within the small grid using the number hints.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/wordminemini.png" width="150" alt="Wordminemini">
                  </div>
             </div>
        </div>  
     </div>
-
  <!-- 워퍼즈-->
 <div class="game-card" data-category="word" data-rank="17" data-mobile="true" onclick="location.href='https://soosooland.com/worpuzz/'">
          <div class="game-card-header">
@@ -1467,23 +1487,20 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>중간 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>중간 격자 속에 숨어있는 단어를 찾으세요.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/worpuzz2.png" width="150" alt="Worpuzz - Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the medium grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the medium grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/worpuzz2.png" width="150" alt="Worpuzz - Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
-
-
 <!-- 셀렉트 워퍼즈-->
 <div class="game-card" data-category="select" data-rank="37" data-mobile="true" onclick="location.href='https://soosooland.com/selectworpuzz.html'">
          <div class="game-card-header">
@@ -1498,21 +1515,20 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/worpuzzmini.png" width="150" alt="Worpuzz - Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the grid</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/worpuzzmini.png" width="150" alt="Worpuzz - Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
 <!-- 셀렉트 워퍼즈마인-->
 <div class="game-card" data-category="select" data-rank="39" data-mobile="true" onclick="location.href='https://soosooland.com/selectwordmine.html'">
          <div class="game-card-header">
@@ -1527,23 +1543,20 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/wordminemini.png" width="150" alt="Worpuzz Mine - Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/wordminemini.png" width="150" alt="Worpuzz Mine - Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
-
-
 <!-- 워퍼즈 메이트-->
 <div class="game-card" data-category="word" data-rank="20" data-mobile="true" onclick="location.href='https://soosooland.com/worpuzzmate/'">
          <div class="game-card-header">
@@ -1558,15 +1571,15 @@ setTimeout(() => {
          </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>중간 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>중간 격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/worpuzzmate.png" width="150" alt="Worpuzzmate- Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the medium grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the medium grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/worpuzzmate.png" width="150" alt="Worpuzzmate - Word search puzzle">
                  </div>
             </div>
@@ -1586,21 +1599,20 @@ setTimeout(() => {
          </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/matekong.png" width="150" alt="Worpuzzmate- Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/matekong.png" width="150" alt="Worpuzzmate - Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
 <!-- 셀렉트 마인워더-->
 <div class="game-card" data-category="select" data-rank="41" data-mobile="true" onclick="location.href='https://soosooland.com/selectmineworder.html'">
          <div class="game-card-header">
@@ -1615,23 +1627,20 @@ setTimeout(() => {
          </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/minewordermini.jpeg" width="150" alt="Worpuzzmate- Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/minewordermini.jpeg" width="150" alt="Worpuzzmate - Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
-
-
  <!-- 워퍼즈 브리즈 -->
 <div class="game-card" data-category="word" data-rank="29" data-mobile="true" onclick="location.href='https://soosooland.com/breeze/'">
             <div class="game-card-header">
@@ -1646,21 +1655,20 @@ setTimeout(() => {
          </a> </div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>중간 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>중간 격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/worpuzzbreeze.png" width="150" alt="Worpuzzbreeze - Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the medium grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the medium grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/worpuzzbreeze.png" width="150" alt="Worpuzzbreeze - Word search puzzle">
                  </div>
             </div>
-            
+            </div>
        </div>  
-    </div>
 <!-- 셀렉트 워퍼즈 브리즈 -->
 <div class="game-card" data-category="select" data-rank="40" data-mobile="true" onclick="location.href='https://soosooland.com/selectbreeze.html'">
             <div class="game-card-header">
@@ -1675,22 +1683,21 @@ setTimeout(() => {
          </a> </div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/breezepop.png" width="150" alt="Worpuzzbreeze - Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/breezepop.png" width="150" alt="Worpuzzbreeze - Word search puzzle">
                  </div>
-            </div>
             
        </div>  
     </div>
-
+</div>
  <!-- 브리즈 젠-->
 <div class="game-card" data-category="word" data-rank="27" data-mobile="true" onclick="location.href='https://soosooland.com/zen/'">
          <div class="game-card-header">
@@ -1705,21 +1712,20 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>큰 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>큰 격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/breezezen.png" width="150" alt="Breeze Zen - Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the large grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the large grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/breezezen.png" width="150" alt="Breeze Zen - Word search puzzle">
                  </div>
             </div>
-       </div>  
     </div>
-
+</div>
  <!-- 브리즈 팝-->
 <div class="game-card" data-category="word" data-rank="26" data-mobile="true"  onclick="location.href='https://soosooland.com/pop/'">
     <div class="game-card-header">
@@ -1734,15 +1740,15 @@ setTimeout(() => {
        </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>작은 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>작은 격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
    <img src="https://soosooland.com/word/breezepop.png" width="150" alt="Breeze pop- Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the small grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the small grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/breezepop.png" width="150" alt="Breeze pop - Word search puzzle">
                  </div>
             </div>
@@ -1762,21 +1768,20 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>더 큰 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>더 큰 격자 속에 숨어있는 단어를 찾으세요.</strong>
+<div class="card-img">
    <img src="https://soosooland.com/word/breezefield.png" width="150" alt="Breeze Field- Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the extra large grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the extra large grid</strong>
+<div class="card-img">
    <img src="https://soosooland.com/word/breezefield.png" width="150" alt="Breeze Field- Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
 <!-- 메이트 콩-->
 <div class="game-card" data-category="word" data-rank="33" data-mobile="true"  onclick="location.href='https://soosooland.com/kong/'">
          <div class="game-card-header">
@@ -1791,21 +1796,20 @@ setTimeout(() => {
              </a></div>
          </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>작은 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>작은 격자 속에 숨어있는 단어를 찾으세요.</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/matekong.png" width="150" alt="Mate kong - Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the small grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the small grid</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/matekong.png" width="150" alt="Mate kong- Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
  <!-- 야구시리즈 -->
 <div class="game-card" data-category="strategy" data-rank="4" data-mobile="true"  onclick="location.href='https://soosooland.com/yagoo/'">
  <div class="rank-badge rank-2">
@@ -1825,21 +1829,20 @@ setTimeout(() => {
           </a></div>     
        </div>
        <div class="game-description-text">
-           <div class="ko-text">
-                  <strong>비밀코드를 맞추는 퍼즐</strong><br>
-               <div align="center">
+           <div class="ko-text lang-block">
+                  <strong>비밀코드를 맞추는 퍼즐</strong>
+   <div class="card-img">
   <img src="https://soosooland.com/images/yagoo2.png" width="150" alt="Bulls and Cows - Number and word guessing game">
                 </div>
            </div>
-           <div class="en-text hidden">
+           <div class="en-text lang-block hidden">
              <strong>Guess the secret code puzzle<br></strong>
-               <div align="center">
+<div class="card-img">
   <img src="https://soosooland.com/images/bullsandcows.png" width="150" alt="Bulls and Cows - Number and word guessing game">
                </div>
            </div>
        </div>
    </div>
-
 <!-- 트링클 게임 -->
 <div class="game-card" data-category="strategy" data-rank="6" data-mobile="true"  onclick="location.href='https://soosooland.com/trinkle/'">
        <div class="game-card-header">
@@ -1854,15 +1857,15 @@ setTimeout(() => {
              </a> </div>
           </div>
           <div class="game-description-text">
-              <div class="ko-text">
-                    <strong>점과 점을 이어 삼각형을 그리세요.</strong><br>
-                  <div align="center">
+              <div class="ko-text lang-block">
+                    <strong>점과 점을 이어 삼각형을 그리세요.</strong>
+<div class="card-img">
    <img src="https://soosooland.com/images/trinkle.png" width="150" alt="Trinkle - Triangle strategy game connecting dots">
                   </div>
               </div>
-              <div class="en-text hidden">
+              <div class="en-text lang-block hidden">
                     <strong>Connect dots to form triangles</strong>
-                  <div align="center">
+<div class="card-img">
    <img src="https://soosooland.com/images/trinkle.png" width="150" alt="Trinkle - Triangle strategy game connecting dots">
                   </div>
               </div>
@@ -1882,21 +1885,20 @@ setTimeout(() => {
              </a> </div>
           </div>
           <div class="game-description-text">
-              <div class="ko-text">
-                    <strong>점과 점을 이어 삼각형을 그리세요.</strong><br>
-                  <div align="center">
+              <div class="ko-text lang-block">
+                    <strong>점과 점을 이어 삼각형을 그리세요.</strong>
+<div class="card-img">
    <img src="https://soosooland.com/images/triterra2.png" width="150" alt="Triterra - Triangle strategy game connecting dots">
                   </div>
               </div>
-              <div class="en-text hidden">
+              <div class="en-text lang-block hidden">
                     <strong>Connect dots to form triangles</strong>
-                  <div align="center">
+<div class="card-img">
    <img src="https://soosooland.com/images/triterra2.png" width="150" alt="Triterra - Triangle strategy game connecting dots">
                   </div>
               </div>
          </div>
     </div>
-
 <!-- 오목 게임 -->
 <div class="game-card" data-category="strategy" data-rank="2" data-mobile="true" onclick="location.href='https://soosooland.com/omok/'">
   <div class="rank-badge rank-2">
@@ -1915,21 +1917,20 @@ setTimeout(() => {
            </a> </div>
          </div>
          <div class="game-description-text">
-              <div class="ko-text">
-                  <strong>돌 5개를 한 줄로 놓으면 이겨요.</strong><br>
-                  <div align="center">
+              <div class="ko-text lang-block">
+                  <strong>돌 5개를 한 줄로 놓으면 이겨요.</strong>
+                  <div class="card-img">
   <img src="https://soosooland.com/images/omok2.png" width="150" alt="Omok - Five in a row strategy board game (Gomoku)">
                   </div>
               </div>
-              <div class="en-text hidden">
+              <div class="en-text lang-block hidden">
        <strong>Get 5 stones in a row to win!<br></strong>
-                  <div align="center">
+<div class="card-img">
   <img src="https://soosooland.com/images/omok2.png" width="150" alt="Omok - Five in a row strategy board game (Gomoku)">
                   </div>
               </div>
           </div>
      </div>
-
 <!-- 워퍼즈 미니 -->
 <div class="game-card" data-category="word" data-rank="24" data-mobile="true"
      onclick="location.href='https://soosooland.com/worzzle/'">
@@ -1947,21 +1948,20 @@ setTimeout(() => {
     </div>
   </div>
          <div class="game-description-text">
-             <div class="ko-text">
-                    <strong>작은 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-                 <div align="center">
+             <div class="ko-text lang-block">
+                    <strong>작은 격자 속에 숨어있는 단어를 찾으세요.</strong>
+<div class="card-img">
   <img src="https://soosooland.com/word/worpuzzmini.png" width="150" alt="Worpuzz mini- Word search puzzle">
                  </div>
             </div> 
-            <div class="en-text hidden">
-                    <strong>Find hidden letters in the small grid</strong><br>
-                 <div align="center">
+            <div class="en-text lang-block hidden">
+                    <strong>Find hidden letters in the small grid</strong>
+                 <div class="card-img">
   <img src="https://soosooland.com/word/worpuzzmini.png" width="150" alt="Worpuzz mini- Word search puzzle">
                  </div>
             </div>
        </div>  
     </div>
-
  <!-- 워퍼즈 몽 -->
 <div class="game-card" data-category="word" data-rank="20" data-mobile="true"
      onclick="location.href='https://soosooland.com/mong/'">
@@ -1980,15 +1980,15 @@ setTimeout(() => {
   </div>
 
   <div class="game-description-text">
-    <div class="ko-text">
-      <strong>큰 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-      <div align="center">
+    <div class="ko-text lang-block">
+      <strong>큰 격자 속에 숨어있는 단어를 찾으세요.</strong>
+      <div class="card-img">
         <img src="https://soosooland.com/word/worpuzzmong.png" width="150" alt="Worpuzz Mong- Word search puzzle">
       </div>
     </div>
-    <div class="en-text hidden">
-      <strong>Find hidden words in the large grid</strong><br>
-      <div align="center">
+    <div class="en-text lang-block hidden">
+      <strong>Find hidden words in the large grid</strong>
+<div class="card-img">
         <img src="https://soosooland.com/word/worpuzzmong.png" width="150" alt="Worpuzz Mong- Word search puzzle">
       </div>
     </div>
@@ -2012,21 +2012,20 @@ setTimeout(() => {
   </div>
 
   <div class="game-description-text">
-    <div class="ko-text">
-      <strong>큰 격자 속에 숨어있는 단어를 찾으세요.</strong><br>
-      <div align="center">
+    <div class="ko-text lang-block">
+      <strong>큰 격자 속에 숨어있는 단어를 찾으세요.</strong>
+      <div class="card-img">
         <img src="https://soosooland.com/word/matezzini.png" width="150" alt="Mate Zzini- Word search puzzle">
       </div>
     </div>
-    <div class="en-text hidden">
-      <strong>Find hidden words in the large grid</strong><br>
-      <div align="center">
+    <div class="en-text lang-block hidden ">
+      <strong>Find hidden words in the large grid</strong>
+<div class="card-img">
         <img src="https://soosooland.com/word/matezzini.png" width="150" alt="Mate Zzini- Word search puzzle">
       </div>
     </div>
   </div>
 </div>
-
       
 <!-- 바로가기 카드 -->
 <div class="game-card install-card" id="pwaCard" data-always-show="true">
@@ -2211,7 +2210,7 @@ function filterGames(category, button) {
     
     // 표시/숨김
     cards.forEach(card => card.style.display = 'none');
-    filtered.forEach(card => card.style.display = 'block');
+filtered.forEach(card => card.style.display = '');
     
     // 재배치
     const grid = document.querySelector('.games-grid');
