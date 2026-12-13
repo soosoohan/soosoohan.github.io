@@ -554,7 +554,6 @@ body {
 
 </head>
 <body>
-
 <!-- 수수랜드 인트로 오버레이 -->
 <div id="intro" style="position:fixed;inset:0;z-index:9999;background:#2e8b8b;display:grid;place-items:center;overflow:hidden">
   <div style="position:absolute;inset:0;display:grid;place-items:center;padding:8vw">
@@ -586,10 +585,9 @@ body {
   <audio id="intro-audio" preload="auto">
     <source src="https://actions.google.com/sounds/v1/animals/bird_chirp.ogg" type="audio/ogg">
   </audio>
-  
 </div>
 
-<!-- 메인 페이지 배경 꽃잎 (인트로 후에도 계속) -->
+<!-- 메인 페이지 배경 꽃잎/눈 (인트로 후에도 계속) -->
 <div id="background-petals" style="
   position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden;opacity:0;
 "></div>
@@ -608,11 +606,20 @@ body {
   0% {transform:translate3d(var(--x,0), 0, 0) rotate(0deg); opacity:.4}
   100% {transform:translate3d(calc(var(--x,0) + 180px), -450px, 0) rotate(360deg); opacity:0}
 }
+/* 눈: 위에서 아래로 내려옴 */
+@keyframes snow-fall{
+  0%   {transform:translate3d(0, 0, 0); opacity:0}
+  10%  {opacity:.95}
+  90%  {opacity:.9}
+  100% {transform:translate3d(var(--x,0), 110vh, 0); opacity:0}
+}
 </style>
 
 <script>
 (function() {
-  // ⭐ 추가: 이번 세션에 이미 인트로를 봤는지 체크
+  // ❄️ 크리스마스 스위치: true = 눈, false = 원래 꽃잎
+  const CHRISTMAS = true;
+
   const alreadyPlayed = sessionStorage.getItem('introPlayed');
 
   const intro = document.getElementById('intro');
@@ -620,25 +627,15 @@ body {
   const bgPetals = document.getElementById('background-petals');
   const startBtn = document.getElementById('intro-start');
   const audio = document.getElementById('intro-audio');
+  const logo = document.getElementById('intro-logo');
 
-  // ⭐ 추가: 이미 봤으면 인트로 즉시 제거하고 배경 꽃잎만 바로 시작
-  if (alreadyPlayed) {
-    intro.remove();
-    bgPetals.style.transition = 'none';
-    bgPetals.style.opacity = '1';
-    startBackgroundPetalsOnly();
-    return; // 아래 애니메이션 로직 전부 스킵
-  }
-// PWA 감지
-  const isPWA = window.matchMedia('(display-mode: standalone)').matches;
-  const introDelay = isPWA ? 3000 : 2500; 
-  
-  // 꽃잎 생성 함수
+  if (CHRISTMAS) logo.textContent = '🎄 Soosooland';
+
+  // 꽃잎 생성
   function createPetal(container, animationName = 'petal-fly', duration = 3500) {
     const petal = document.createElement('div');
     const startX = Math.random() * window.innerWidth;
     const drift = (Math.random() - 0.5) * 100;
-    
     petal.style.cssText = `
       position:absolute;
       left:${startX}px;
@@ -651,51 +648,84 @@ body {
       animation:${animationName} ${duration}ms linear forwards;
       --x:${drift}px;
     `;
-    
     container.appendChild(petal);
     setTimeout(() => petal.remove(), duration);
   }
-// 인트로 꽃잎 (많이, 빠르게)
-const introInterval = setInterval(() => createPetal(petals), 180);
 
-// 1️⃣ 버튼 안 보이게
-startBtn.style.display = 'none';
+  // 눈송이 생성 (크기·속도·좌우 흔들림 제각각)
+  function createSnow(container, big) {
+    const flake = document.createElement('div');
+    const startX = Math.random() * window.innerWidth;
+    const drift = (Math.random() - 0.5) * 160;
+    const size = 4 + Math.random() * (big ? 9 : 6);
+    const duration = (big ? 5000 : 8000) + Math.random() * 4000;
+    flake.style.cssText = `
+      position:absolute;
+      left:${startX}px;
+      top:-20px;
+      width:${size}px;
+      height:${size}px;
+      background:#fff;
+      border-radius:50%;
+      box-shadow:0 0 6px rgba(255,255,255,.8);
+      animation:snow-fall ${duration}ms linear forwards;
+      --x:${drift}px;
+    `;
+    container.appendChild(flake);
+    setTimeout(() => flake.remove(), duration);
+  }
 
-// 배경 꽃잎 시작 함수 (적게, 천천히)
-function startBackgroundPetals() {
-  setInterval(() => createPetal(bgPetals, 'bg-petal-fly', 4500), 1200);
-}
+  // 인트로용 (많이, 빠르게)
+  function spawnIntro() {
+    if (CHRISTMAS) createSnow(petals, true);
+    else createPetal(petals);
+  }
+  // 배경용 (적게, 천천히)
+  function spawnBackground() {
+    if (CHRISTMAS) createSnow(bgPetals, false);
+    else createPetal(bgPetals, 'bg-petal-fly', 4500);
+  }
+  function startBackground() {
+    setInterval(spawnBackground, CHRISTMAS ? 600 : 1200);
+  }
 
-// 인트로 종료
-setTimeout(() => {
-  clearInterval(introInterval);
-  startBtn.textContent = 'Start';
-  startBtn.style.display = 'block';
-  
-  startBtn.onclick = () => {
-    audio.play().catch(() => {});
-    intro.style.transition = 'opacity 800ms';
-    intro.style.opacity = '0';
-    
-    setTimeout(() => {
-      intro.remove();
-     // 배경 꽃잎 시작
+  // 이미 이번 세션에 인트로를 봤으면 바로 배경만
+  if (alreadyPlayed) {
+    intro.remove();
+    bgPetals.style.transition = 'none';
+    bgPetals.style.opacity = '1';
+    startBackground();
+    return;
+  }
+
+  const isPWA = window.matchMedia('(display-mode: standalone)').matches;
+  const introDelay = isPWA ? 3000 : 2500;
+
+  const introInterval = setInterval(spawnIntro, CHRISTMAS ? 90 : 180);
+
+  startBtn.style.display = 'none';
+
+  setTimeout(() => {
+    clearInterval(introInterval);
+    startBtn.textContent = 'Start';
+    startBtn.style.display = 'block';
+
+    startBtn.onclick = () => {
+      audio.play().catch(() => {});
+      intro.style.transition = 'opacity 800ms';
+      intro.style.opacity = '0';
+
+      setTimeout(() => {
+        intro.remove();
         bgPetals.style.transition = 'opacity 1s';
         bgPetals.style.opacity = '1';
-        startBackgroundPetals();
-        // ⭐ 추가: 인트로 한 번 봤다고 기록
+        startBackground();
         sessionStorage.setItem('introPlayed', 'true');
       }, 800);
     };
   }, introDelay);
 
-  // 2️⃣ introDelay 후에 버튼을 자동으로 눌러줌
   setTimeout(() => startBtn.onclick(), introDelay);
-
-  // ⭐ 추가: alreadyPlayed일 때 쓸 배경 꽃잎 전용 함수 (스코프 밖에서도 접근 가능하게)
-  function startBackgroundPetalsOnly() {
-    setInterval(() => createPetal(bgPetals, 'bg-petal-fly', 4500), 1200);
-  }
 })();
 </script>
  <div class="games-hub">
